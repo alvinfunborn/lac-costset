@@ -2,6 +2,8 @@
 
 [中文](README.zh-CN.md) | [English](README.md)
 
+欢迎通过 [Ko-fi 赞助开发](https://ko-fi.com/alvinfunborn)，支持 LaC.CostSet 的持续维护、兼容性修复和文档改进。赞助完全自愿，插件保持免费开源。
+
 管理你的物品清单：在 Markdown 文件中嵌入结构化的 TOML 数据，记录价格、购入与结束日期、标签以及可回收价值。插件会提供趋势图、筛选和编辑界面，方便你追踪每日成本。
 
 ![Demo](docs/demo.png)

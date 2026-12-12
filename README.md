@@ -2,6 +2,8 @@
 
 [English](README.md) | [中文](README.zh-CN.md)
 
+[Support development on Ko-fi](https://ko-fi.com/alvinfunborn). Optional tips help maintain LaC.CostSet, fix compatibility issues, and improve documentation. The plugin remains free and open source.
+
 Manage your belongings as structured TOML-in-Markdown inside Obsidian. Track price, purchase/end dates, tags, and optional recycle value. Explore daily cost trends, filter by tags, search, sort, and add/edit items with a clean UI.
 
 ![Demo](docs/demo.png)
