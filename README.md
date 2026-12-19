@@ -17,6 +17,10 @@ Manage your belongings as structured TOML-in-Markdown inside Obsidian. Track pri
 - **Add/edit/delete items** in place. Long-press a card to temporarily toggle hidden (not persisted).
 - **Local-first**: All data stays inside your vault.
 
+## Related tools
+
+- **[LaC.Roadmap](https://github.com/alvinfunborn/lac-roadmap?utm_source=lac-costset&utm_medium=readme&utm_campaign=related)** — Plan a trip and map each day in Obsidian.
+
 ## How to open the view
 
 - Command palette: run "Open LaC.CostSet" (command id: `open-lac-costset`). The plugin will use the configured entry file (see Settings) and create a sample if missing.

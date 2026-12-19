@@ -117,5 +117,12 @@ export class LacCostSetSettingTab extends PluginSettingTab {
 					this.display();
 				});
 			});
+
+		const related = containerEl.createEl('p', { cls: 'setting-item-description' });
+		related.createEl('a', {
+			text: 'LaC.Roadmap ↗',
+			attr: { href: 'https://github.com/alvinfunborn/lac-roadmap?utm_source=lac-costset&utm_medium=app&utm_campaign=related', target: '_blank', rel: 'noopener noreferrer' },
+		});
+		related.appendText(' · ' + t('settings.related'));
 	}
 }

@@ -17,6 +17,10 @@
 - **就地编辑**：卡片点击编辑，长按可临时隐藏（不写回文件）。
 - **本地优先**：所有数据保存在你的 Vault 中。
 
+## 同一作者的工具
+
+- **[LaC.Roadmap](https://github.com/alvinfunborn/lac-roadmap/blob/main/README.zh-CN.md?utm_source=lac-costset&utm_medium=readme&utm_campaign=related)** — 在 Obsidian 里排行程，在地图上回看每天的路线。
+
 ## 如何打开视图
 
 - 命令面板执行 “Open LaC.CostSet”（命令 ID：`open-lac-costset`）。

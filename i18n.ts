@@ -81,6 +81,7 @@ const dict: Dict = {
 	'settings.defaultIcon.desc': { zh: '新资产的默认图标，仅支持 1 个 Emoji', en: 'Default icon for new assets (single Emoji only)' },
 	'settings.defaultIcon.placeholder': { zh: '📦', en: '📦' },
 	'settings.locale.name': { zh: '语言', en: 'Language' },
+	'settings.related': { zh: '在 Obsidian 里排行程，在地图上回看每天的路线。', en: 'Plan a trip and map each day in Obsidian.' },
 	'settings.locale.desc': { zh: '界面语言', en: 'Interface language' },
 	'settings.locale.option.auto': { zh: '跟随系统', en: 'Auto' },
 	'settings.locale.option.zh': { zh: '中文', en: 'Chinese' },
